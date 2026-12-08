@@ -1,0 +1,5 @@
+anthropic>=0.40.0
+traceloop-sdk>=0.33.0
+# opentelemetry-sdk 1.46 removed LogExporter, which traceloop-sdk 0.63.x still imports
+opentelemetry-sdk<1.46
+requests>=2.31.0
