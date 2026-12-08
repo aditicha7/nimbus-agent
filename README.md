@@ -1,7 +1,19 @@
-# NewCo Research Agent — Observe take-home
+# Nimbus — a research agent for LLM observability experiments
 
 A small multi-turn agent (Claude + 9 tools in a loop) instrumented via
-OpenLLMetry.
+OpenLLMetry, used to compare LLM observability products on the same
+conversations, traces, metrics, and evaluations. It started as the
+[observe-takehome](https://github.com/aditicha7/observe-takehome) agent.
+
+## Setup
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+cp .env.example .env   # then add your ANTHROPIC_API_KEY
+set -a; source .env; set +a
+.venv/bin/python agent.py
+```
 
 ## Files
 
